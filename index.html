@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161715">
+  <meta name="description" content="牛马状态测试，五项轻量自测，看看工作、情绪、性格和关系里的自己。">
+  <title>牛马状态测试｜今天的你，还好吗？</title>
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top"><span class="brand-mark"><img src="assets/mark.png" width="25" height="25" alt=""></span><span data-copy="brand">牛马状态测试</span></a>
+      <nav class="main-nav" data-label="navLabel" aria-label="主导航">
+        <a href="#tests" data-copy="navTests">测试项目</a>
+        <a href="#everyday" data-copy="navEveryday">日常功能</a>
+        <a href="#faq" data-copy="navFaq">常见问题</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language" id="language" type="button" lang="en" aria-label="Switch to English">EN</button>
+        <button class="button small" type="button" data-qr aria-expanded="false" aria-controls="wechat-popover"><span data-copy="try">扫码体验</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div>
+          <p class="eyebrow hero-eyebrow"><span class="live-dot"></span><span data-copy="platform">微信小程序</span></p>
+          <h1 id="hero-title"><span data-copy="heroLead">今天的你，</span><em data-copy="heroAccent">还好吗？</em></h1>
+        </div>
+        <div>
+          <p class="hero-description" data-copy="heroDescription">工作值不值，情绪还剩多少电？<br>用五项轻量自测，看看此刻的自己。</p>
+          <div class="hero-actions">
+            <button class="button" type="button" data-qr aria-expanded="false" aria-controls="wechat-popover"><span class="scan-icon" aria-hidden="true"></span><span data-copy="try">扫码体验</span></button>
+            <a class="button secondary" href="#tests" data-copy="browse">浏览测试</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-art" role="group" data-label="heroArtLabel" aria-label="牛马小程序的真实界面预览">
+        <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div><div class="orbit orbit-three" aria-hidden="true"></div>
+        <div class="stage-corner stage-corner-left" aria-hidden="true"></div><div class="stage-corner stage-corner-right" aria-hidden="true"></div>
+        <figure class="device hero-device device-left"><img width="454" height="980" src="assets/work.webp" data-alt="altWork" alt="工作性价比结果示例"></figure>
+        <figure class="device hero-device device-right"><img width="454" height="980" src="assets/mbti.webp" data-alt="altMbti" alt="MBTI 人格倾向结果示例"></figure>
+        <figure class="device hero-device device-main"><img width="454" height="980" src="assets/home.webp" data-alt="altHome" alt="牛马状态测试首页与倒计时" fetchpriority="high"></figure>
+        <span class="stage-label" data-copy="sampleLabel">小程序实拍 · 示例结果</span>
+      </div>
+      <div class="hero-notes">
+        <span data-copy="noteTests">五项自测</span><span data-copy="noteCountdown">下班与假期倒计时</span><span data-copy="noteLocal">作答在本地完成</span>
+      </div>
+    </section>
+
+    <section class="tests section wrap" id="tests" aria-labelledby="tests-title">
+      <div class="section-heading">
+        <p class="eyebrow accent" data-copy="navTests">测试项目</p>
+        <h2 id="tests-title" data-copy="testsTitle">今天，先测哪一个？</h2>
+        <p data-copy="testsDescription">选一项看看测什么，以及完成后会收到怎样的报告。</p>
+      </div>
+      <div id="test-tabs" class="tabs" role="tablist" data-label="navTests" aria-label="测试项目"></div>
+      <div class="test-panel" id="test-panel" role="tabpanel" tabindex="0">
+        <div class="test-copy">
+          <p class="eyebrow test-caption" id="test-caption"></p>
+          <h3 id="test-title"></h3>
+          <p id="test-description"></p>
+          <ul id="test-points" class="test-points"></ul>
+          <button class="button" type="button" data-qr aria-expanded="false" aria-controls="wechat-popover"><span class="scan-icon" aria-hidden="true"></span><span data-copy="try">扫码体验</span></button>
+        </div>
+        <figure class="test-art" id="test-art">
+          <div class="device test-device"><img id="test-image" width="454" height="980" src="assets/work.webp" alt="工作性价比结果示例"></div>
+          <figcaption class="art-label" data-copy="sampleShort">报告示例</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap" id="everyday" aria-labelledby="everyday-title">
+      <div class="section-heading">
+        <p class="eyebrow accent" data-copy="navEveryday">日常功能</p>
+        <h2 id="everyday-title" data-copy="everydayTitle">想看看离休息还有多久？</h2>
+        <p data-copy="everydayDescription">打开首页看倒计时。测完之后，也可以把报告做成一张图。</p>
+      </div>
+      <div class="everyday-grid">
+        <article class="use-card countdown-card">
+          <div class="use-copy"><h3 data-copy="countdownTitle">给休息留个盼头。</h3><p data-copy="countdownDescription">下班、周末和下一次法定假日，首页一次看清。</p></div>
+          <div class="everyday-art countdown-art"><img src="assets/countdown.webp" width="430" height="237" alt="小程序首页的三张倒计时卡片" data-alt="altCountdown" loading="lazy"></div>
+        </article>
+        <article class="use-card report-card">
+          <div class="use-copy"><h3 data-copy="reportTitle">把结果存成一张图。</h3><p data-copy="reportDescription">在结果页点「分享结果」，生成报告图片，再用微信分享。</p></div>
+          <div class="everyday-art share-art"><img src="assets/share.webp" width="430" height="310" alt="小程序情绪报告与分享结果按钮" data-alt="altShare" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section faq wrap" id="faq" aria-labelledby="faq-title">
+      <div class="section-heading"><p class="eyebrow accent" data-copy="navFaq">常见问题</p><h2 id="faq-title" data-copy="faqTitle">体验前，你可能想知道</h2></div>
+      <div class="faq-list" id="faq-list"></div>
+    </section>
+
+    <section class="wrap closing-wrap">
+      <div class="closing">
+        <div><p class="eyebrow" data-copy="platform">微信小程序</p><h2 data-copy="closingTitle">给自己几分钟。</h2><p data-copy="closingDescription">打开微信扫一扫，从你最在意的一项开始。</p></div>
+        <button class="button dark-button" type="button" data-qr aria-expanded="false" aria-controls="wechat-popover"><span class="scan-icon" aria-hidden="true"></span><span data-copy="try">扫码体验</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="brand" href="#top"><span class="brand-mark"><img src="assets/mark.png" width="25" height="25" alt=""></span><span data-copy="brand">牛马状态测试</span></a>
+    <p data-copy="footerNote">测试结果仅供娱乐与自我观察。</p>
+    <a href="#top" data-copy="backToTop">返回顶部</a>
+  </footer>
+
+  <aside id="wechat-popover" popover="manual" role="dialog" aria-labelledby="qr-title" aria-describedby="qr-help">
+    <button class="close-qr" id="close-qr" type="button" data-label="qrClose" aria-label="关闭二维码"><span aria-hidden="true">×</span></button>
+    <p id="qr-title" data-copy="qrTitle">微信扫一扫</p>
+    <p id="qr-help" data-copy="qrHelp">手机上可长按识别小程序码</p>
+    <img src="assets/wechat-code.jpg" width="430" height="430" data-alt="qrAlt" alt="牛马状态测试微信小程序体验码">
+  </aside>
+</body>
+</html>
